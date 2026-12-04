@@ -145,6 +145,7 @@ La galaxie est une grille (par défaut **60×60**) avec wrapping sur les bords (
 - `carte_export_systemes` / `carte_export_radars` / `carte_export_detections` / `carte_export_detections_alliance` / `carte_export_type_systemes` / `carte_export_type_flottes` : contenu de « Exporter systèmes » (détections propres, de l'alliance et flottes décochées par défaut)
 - `carte_flottes_importees` : flottes importées par « Importer systèmes », datées de leur tour
 - `carte_alliance_colors` : mode de couleur « par alliance » de la carte, couleur et activation de chaque alliance (clé = nom)
+- `carte_alliances_publiques` : alliances non secrètes lues sur la page des statistiques du jeu (tour, membres, noms des secrètes), pour le mode « par alliance »
 - `mapNotes` : annotations utilisateur sur la carte
 - `deplacements_tour_*` : ordres de déplacement saisis sur la carte, par tour
 - `recherche-technologique-tour-*` / `recherche-technologique-budget-tour-*` : allocation et budget de recherche par tour
