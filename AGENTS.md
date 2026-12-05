@@ -46,6 +46,7 @@ src/
 │   │   ├── CanvasMap.tsx      # Rendu canvas (~2100 lignes)
 │   │   ├── MiniMap.tsx        # Miniature de la galaxie
 │   │   ├── InfoPanel.tsx      # Panneau d'info de la case sélectionnée (flottes à portée, notes, combats)
+│   │   ├── CouleursCommandants.tsx # Liste « commandant + couleur » des modes de couleur par alliance / par joueur
 │   │   ├── FleetPicker.tsx    # Popup « Flottes sur la case » : source du glisser-déposer des flottes
 │   │   ├── ZoneDialog.tsx     # Dialogue d'édition de zones
 │   │   ├── ZoneEditor.tsx     # Interface de dessin de zones
@@ -148,6 +149,7 @@ La galaxie est une grille (par défaut **60×60**) avec wrapping sur les bords (
 - `carte_alliances_publiques` : alliances non secrètes lues sur la page des statistiques du jeu (tour, membres, noms des secrètes), pour le mode « par alliance »
 - `carte_commandant_colors` : mode « par alliance », couleur choisie pour un commandant (clé = numéro), prioritaire sur ses alliances
 - `carte_couleur_partage` : mode « par alliance », couleur des systèmes partagés entre commandants de couleurs différentes
+- `carte_joueur_colors` : mode « par joueur », couleur choisie pour un commandant (clé = numéro), à la place de sa couleur calculée
 - `mapNotes` : annotations utilisateur sur la carte
 - `deplacements_tour_*` : ordres de déplacement saisis sur la carte, par tour
 - `recherche-technologique-tour-*` / `recherche-technologique-budget-tour-*` : allocation et budget de recherche par tour
