@@ -206,6 +206,11 @@ Quatre modes de couleur existent (boutons "Par diplo" / "par race" / "par joueur
   membres du rapport priment). La dernière liste lue est gardée dans le localStorage `carte_alliances_publiques`
   (tour, date du chargement) : elle sert en attendant la lecture, ou si le site ne répond pas. Les alliances secrètes ne sont listées que par leur nom : le site ne
   donne pas leurs membres.
+  Sous les alliances, « Colorer un commandant… » (liste de recherche des commandants de `data.xml`) donne une
+  couleur à un commandant précis (localStorage `carte_commandant_colors`, clé = numéro) : elle prime sur ses
+  alliances, et sur la couleur « moi » si on se choisit soi-même ; « × » la retire. Un sélecteur règle aussi la
+  couleur des systèmes partagés entre commandants de couleurs différentes (`carte_couleur_partage`, orange
+  `#fb923c` par défaut, bouton ↺ pour y revenir). Ces réglages ne s'appliquent qu'au mode « par alliance ».
 
 #### flotte
 
